@@ -1,1 +1,48 @@
- 
+ header {
+    margin: 30px;
+    padding: 15px;
+    text-align: center;
+
+    /* Mantienes tu imagen, pero le ponemos un degradado oscuro encima
+       para que el texto neón resalte y se lea bien */
+    background-image:
+        linear-gradient(rgba(7,7,15,.75), rgba(7,7,15,.75)),
+        url("fondo1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: 2px solid #00f0ff;
+    border-radius: 20px;
+
+    /* Glow neón exterior + interior */
+    box-shadow:
+        0 0 15px rgba(0,240,255,.6),
+        0 0 40px rgba(0,240,255,.35),
+        inset 0 0 25px rgba(255,47,208,.15);
+
+    /* Transición para que el brillo se intensifique al pasar el mouse */
+    transition: box-shadow .4s ease;
+}
+
+header:hover {
+    box-shadow:
+        0 0 25px rgba(0,240,255,.9),
+        0 0 70px rgba(255,47,208,.6),
+        inset 0 0 35px rgba(0,240,255,.25);
+}
+
+#titulo {
+    font: bold 36px verdana, sans-serif;
+    letter-spacing: 2px;
+
+    /* Gradiente neón en el texto */
+    background: linear-gradient(90deg, #00f0ff, #a855f7, #ff2fd0);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    /* Sombra neón en lugar de la gris */
+    filter: drop-shadow(0 0 8px rgba(0,240,255,.8))
+            drop-shadow(0 0 18px rgba(255,47,208,.5));
+}
