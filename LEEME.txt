@@ -1,0 +1,10 @@
+EL SENTIDO DE LA VIDA — CÓDIGO DEL ARTEFACTO
+
+1. Deja index.html, estilo.css, script.js y portada.webp en la misma carpeta, sin renombrarlos.
+2. Abre index.html con doble clic.
+3. La portada es portada.webp; si la mueves o la renombras, no se verá.
+
+Para cambiar el diseño:
+- El título y los párrafos están en index.html.
+- Los colores están al principio de estilo.css, en --acento y --fondo.
+- El tamaño de la letra está en estilo.css, en --fs.
